@@ -1,0 +1,27 @@
+{
+  "spider": "https://mirror.ghproxy.com/https://github.com/gaotianliuyun/gao/raw/master/lib/jar/custom_spider.jar",
+  "sites": [
+    {
+      "key": "feimao",
+      "name": "肥猫影视",
+      "type": 3,
+      "api": "csp_AppYsV2",
+      "ext": "http://肥猫.com",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "fantaiying",
+      "name": "饭太硬影视",
+      "type": 3,
+      "api": "http://fty.xxooo.cf/tv",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": ["youku", "qq", "iqiyi", "qiyi", "letv", "sohu", "tudou", "pptv", "mgtv", "wasu"]
+}
