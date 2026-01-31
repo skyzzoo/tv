@@ -21,7 +21,17 @@
       "filterable": 1
     }
   ],
-  "lives": [],
-  "parses": [],
+  "lives": [
+    {
+      "name": "国内直播",
+      "type": 0,
+      "url": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/ssili126/tv/main/itvlist.txt",
+      "playerType": 1
+    }
+  ],
+  "parses": [
+    {"name": "解析1","type": 3,"url": "Demo"},
+    {"name": "解析2","type": 3,"url": "Web"}
+  ],
   "flags": ["youku", "qq", "iqiyi", "qiyi", "letv", "sohu", "tudou", "pptv", "mgtv", "wasu"]
 }
